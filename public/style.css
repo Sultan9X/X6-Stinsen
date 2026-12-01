@@ -24,7 +24,7 @@
 
 :root {
   /* colour: chrome ~65%, mahogany ~25%, red one thing per view */
-  --surface: #e8eaec;
+  --surface: #cae7f7; /* page background: light sky blue */
   --chrome: #c3c7cb;
   --ink: #48261d;
   --brand: #cc3d2d;
@@ -238,7 +238,7 @@ p:last-child { margin-bottom: 0; }
 .route li.end::before { background: var(--chrome); }
 .route .stop { font-weight: 600; }
 .route .note { opacity: .8; text-align: right; }
-.route-foot { margin-top: var(--space-4); padding-top: var(--space-4); border-top: 1px solid rgba(232, 234, 236, .35); }
+.route-foot { margin-top: var(--space-4); padding-top: var(--space-4); border-top: 1px solid rgba(202, 231, 247, .35); }
 @media (max-width: 900px) { .story { grid-template-columns: 1fr; gap: var(--space-8); } }
 
 /* ---------- membership ---------- */

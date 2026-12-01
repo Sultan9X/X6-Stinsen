@@ -3,7 +3,7 @@
 Static site (plain HTML/CSS/JS, no build step) for X6 STUDIO, coworking space and office hotel.
 Customers: artists and painters, DJs, musicians, creatives and game studios. Spaces: art studio, music room,
 desk, team office, meeting room. Plans: Desk, Studio, Team office.
-Built from the X6 STUDIO design system: chrome grey `#e8eaec` / `#c3c7cb`, mahogany `#48261d`, train red `#cc3d2d`
+Built from the X6 STUDIO design system: sky-blue background `#cae7f7`, chrome grey `#c3c7cb`, mahogany `#48261d`, train red `#cc3d2d`
 (one red thing per view, fill only), BigBoss Crew for the wordmark and page titles (h1), Comico for section titles (h2) and the short
 loud bits (nav, buttons, labels, card titles, the departure board, times), Zodiak for reading text.
 
