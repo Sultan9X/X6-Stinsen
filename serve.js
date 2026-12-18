@@ -1,4 +1,4 @@
-// Local preview for the X6 STUDIO site: serves public/ on http://localhost:8060.
+// Local preview for the X6 COWORKING site: serves public/ on http://localhost:8060.
 // A POST from the visit form just redirects to its action (Netlify Forms only works when deployed).
 const http = require('http');
 const fs = require('fs');
@@ -23,4 +23,4 @@ http.createServer((req, res) => {
   }
   res.writeHead(200, { 'Content-Type': types[path.extname(file)] || 'application/octet-stream' });
   fs.createReadStream(file).pipe(res);
-}).listen(port, () => console.log(`X6 STUDIO on http://localhost:${port}`));
+}).listen(port, () => console.log(`X6 COWORKING on http://localhost:${port}`));

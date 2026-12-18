@@ -1,6 +1,6 @@
-# X6 STUDIO website
+# X6 COWORKING website
 
-Static site (plain HTML/CSS/JS, no build step) for X6 STUDIO, coworking space and office hotel.
+Static site (plain HTML/CSS/JS, no build step) for X6 COWORKING, coworking space and office hotel.
 Customers: artists and painters, DJs, musicians, creatives and game studios. Spaces: art studio, music room,
 desk, team office, meeting room. Plans: Desk, Studio, Team office.
 Built from the X6 STUDIO design system: sky-blue background `#cae7f7`, chrome grey `#c3c7cb`, mahogany `#48261d`, train red `#cc3d2d`

@@ -1,4 +1,4 @@
-// X6 STUDIO: mobile menu, Stockholm clock on the board, current year.
+// X6 COWORKING: mobile menu, Stockholm clock on the board, current year.
 (function () {
   var toggle = document.querySelector('.menu-toggle');
   var nav = document.getElementById('nav');
